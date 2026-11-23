@@ -1,2 +1,2 @@
 /* يكتبه scripts/publish-tunnel.mjs */
-window.PLATFORM_API = "https://bidding-bronze-occurrence-sao.trycloudflare.com";
+window.PLATFORM_API = "https://reports-oval-ranks-canyon.trycloudflare.com";
