@@ -1,2 +1,2 @@
 /* يكتبه scripts/publish-tunnel.mjs */
-window.PLATFORM_API = "https://none-parker-film-worldcat.trycloudflare.com";
+window.PLATFORM_API = "https://keywords-flu-brunette-exception.trycloudflare.com";
