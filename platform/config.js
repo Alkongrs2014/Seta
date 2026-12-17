@@ -1,2 +1,2 @@
 /* يكتبه scripts/publish-tunnel.mjs */
-window.PLATFORM_API = "https://sponsored-pulse-fabulous-valves.trycloudflare.com";
+window.PLATFORM_API = "https://api.trycloudflare.com";
