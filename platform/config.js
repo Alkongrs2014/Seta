@@ -1,2 +1,2 @@
 /* يكتبه scripts/publish-tunnel.mjs */
-window.PLATFORM_API = "https://registered-discovery-side-geographic.trycloudflare.com";
+window.PLATFORM_API = "https://golden-blue-advice-collected.trycloudflare.com";
