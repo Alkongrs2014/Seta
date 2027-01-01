@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:28:10.090Z",
+  "updated": "2027-01-01T17:30:24.596Z",
   "sources": {
     "btc": "ok",
     "dxy": "ok",
@@ -28,12 +28,12 @@
   "corrSpx90": 0.4935286520957097,
   "corrGold30": 0.10627388370180332,
   "etf": {
-    "last": 0,
+    "last": -32.4,
     "lastDate": 1798675200000,
-    "flow5d": 470,
-    "flow20d": -1386.5,
-    "streak": 0,
-    "cumulative": 49333.79999999993,
+    "flow5d": 437.6,
+    "flow20d": -1418.9,
+    "streak": -1,
+    "cumulative": 49301.39999999993,
     "days": 746
   },
   "series": true
